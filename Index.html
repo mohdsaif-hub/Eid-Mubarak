@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Eid Mubarak</title>
+
+  <style>
+    body {
+      margin: 0;
+      background: radial-gradient(#0b1c2d, #000814);
+      color: white;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      overflow: hidden;
+      padding-bottom: 30px;
+    }
+
+    h1 {
+      margin-top: 40px;
+      color: #ffd700;
+      font-size: 32px;
+    }
+
+    .moon {
+      width: 180px;
+      height: 180px;
+      margin: 20px auto;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 4px solid #ffd700;
+      box-shadow: 0 0 25px rgba(255,215,0,0.7);
+      position: relative;
+      z-index: 2;
+    }
+
+    .moon img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    p {
+      font-size: 18px;
+      margin: 20px;
+      line-height: 1.6;
+    }
+
+    .name {
+      margin-top: 20px;
+      font-size: 20px;
+      color: #90ee90;
+    }
+
+    .star {
+      position: absolute;
+      width: 2px;
+      height: 2px;
+      background: white;
+      border-radius: 50%;
+      animation: blink 2s infinite ease-in-out;
+    }
+
+    @keyframes blink {
+      0% { opacity: 0.2; }
+      50% { opacity: 1; }
+      100% { opacity: 0.2; }
+    }
+
+    audio {
+      margin-top: 25px;
+      width: 90%;
+      max-width: 300px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Eid ka Chaand Mubarak 🌙</h1>
+
+  <div class="moon">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/e/e1/FullMoon2010.jpg">
+  </div>
+
+  <p>
+    Allah aapki zindagi me  
+    khushiyan, barkat aur sukoon ata farmaye.
+  </p>
+
+  <div class="name">
+    — Duaon ke saath<br>
+    <strong>Mohd Saif</strong>
+  </div>
+
+  <script>
+    for (let i = 0; i < 100; i++) {
+      let star = document.createElement("div");
+      star.className = "star";
+      star.style.top = Math.random() * window.innerHeight + "px";
+      star.style.left = Math.random() * window.innerWidth + "px";
+      star.style.animationDuration = (Math.random() * 3 + 1) + "s";
+      document.body.appendChild(star);
+    }
+  </script>
+
+</body>
+</html>
